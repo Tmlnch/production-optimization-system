@@ -6,18 +6,32 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "reset:factory": "node scripts/reset-factory-data.mjs",
+    "seed:factory": "node scripts/seed-factory-data.mjs",
+    "seed:milp-test": "node scripts/seed-milp-test-data.mjs",
+    "seed:parallel-furniture": "node scripts/seed-parallel-furniture-data.mjs",
+    "migrate:demand": "node scripts/migrate-demand-schema.mjs",
+    "demo:milp": "node scripts/demo-milp.mjs"
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "framer-motion": "^12.38.0",
+    "glpk.js": "^5.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.8.0",
+    "mongoose": "^9.3.2",
     "next": "16.2.1",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4",
+    "@tailwindcss/postcss": "^4.2.2",
+    "autoprefixer": "^10.4.27",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.2.1",
-    "tailwindcss": "^4"
+    "postcss": "^8.5.8",
+    "tailwindcss": "^4.2.2"
   }
 }
